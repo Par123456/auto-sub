@@ -1,1 +1,2 @@
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?security=tls&sni=quick2.634570.xyz&insecure=0&alpn=h3#
 tuic://cd1b0ae0-4010-11ee-953a-f23c9164ca5d:cd1b0ae0-4010-11ee-953a-f23c9164ca5d@104.105.139.38:443?alpn=h3&congestion_control=bbr&sni=de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com&udp_relay_mode=native#@OutlineReleasedKey
