@@ -1,5 +1,4 @@
+socks://Og@185.180.131.192:9999#@FarazV2ray
 socks://Og@2.184.90.143:10809#@FarazV2ray
-socks://REp5MVQwZHQ6c1puRDhHVHo@144.225.47.106:42000#@FarazV2ray
-socks://Snp1ZmlKNjI6NzViUG9SY0I@216.132.114.27:62000#@FarazV2ray
-socks://UXlWZG81a3M6bGNGYThkVEg@94.194.165.32:62000#@FarazV2ray
 socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
+socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#@FarazV2ray
