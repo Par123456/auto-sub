@@ -1,1 +1,2 @@
 socks://dV9yYjFkYmEyOmwxdGxyZHg1MnY@66.253.2.69:62000#
+socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#@FarazV2ray
