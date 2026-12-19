@@ -38,7 +38,6 @@ hysteria2://VpNJEy@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salama
 hysteria2://VpNJEy@[2a0f:5707:aaf1:11a6::1]:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://VpNJEy@[2a0f:5707:aaf1:11a6::1]:5707?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram@vpnjey
 hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?insecure=1&sni=sync.lvregina.top#@OutlineReleasedKey
-hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#@OutlineReleasedKey
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?insecure=0&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#@VPsave
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#@VPsave
 hysteria2://af9e1b9f-3ee6-4184-a330-bb110419687a@jp.555199.xyz:20000/?insecure=0&sni=sg.555199.xyz&mport=20000-30000#
