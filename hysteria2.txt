@@ -18,6 +18,7 @@ hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-kr-003.fastervpn.world:443?insecure=1&s
 hysteria2://KevinZakarian@179.61.132.96:8443?insecure=1&sni=179.61.132.96&obfs=salamander&obfs-password=KevinZakarian#
 hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?insecure=0&alpn=h3&sni=us.accuratenetworkchecker.ir&obfs=salamander&obfs-password=jf1hn2edhv06cp6p#
+hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?insecure=0&sni=us.accuratenetworkchecker.ir&obfs=salamander&obfs-password=jf1hn2edhv06cp6p#@vmesskhodam
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?insecure=0&sni=us.accuratenetworkchecker.ir&obfs=salamander&obfs-password=jf1hn2edhv06cp6p#configraygan-11
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&alpn=h3&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#
 hysteria2://StableInternet@us-super.accuratenetworkchecker.ir:37842?security=tls&obfs=salamander&obfs-password=jf1hn2edhv06cp6p&insecure=0&sni=us.accuratenetworkchecker.ir#@vmesskhodam
