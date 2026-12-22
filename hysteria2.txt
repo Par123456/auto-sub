@@ -10,6 +10,8 @@ hysteria2://1798449136:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:eegxCTkvj8Go8eBjADsy
 hysteria2://1798449136@84.38.185.57:443?alpn=h3&sni=us3.lumacache.com&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:443?insecure=1&sni=iosapps.itunes.apple.com#
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:50000-53000/?insecure=1&pinSHA256=cf7790610abd92e3c38d6bcf932d34ace22b8edfa9260d6a1270722359595502&sni=iosapps.itunes.apple.com#
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&alpn=h3&sni=dad711b3142c029c8dafed1a.excloud.fun#
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&sni=dad711b3142c029c8dafed1a.excloud.fun#
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?insecure=0&alpn=h3&sni=dl.shayanshopsoftnew.ir&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#@meliproxyy
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?insecure=1&alpn=h3&sni=dl.shayanshopsoftnew.ir&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?insecure=1&sni=dl.shayanshopsoftnew.ir&obfs=salamander&obfs-password=salamander#
@@ -60,6 +62,8 @@ hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::11]:22000?security=tls&sni=www.m
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000?security=tls&sni=www.microsoft.com&insecure=1&alpn=h3#
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::5]:22000?security=tls&sni=www.microsoft.com&insecure=1#
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::6]:22000?security=tls&sni=www.microsoft.com&insecure=1#
+hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?insecure=1&alpn=h3&sni=fn.acekai.ru#
+hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?insecure=1&sni=fn.acekai.ru#
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#@OutlineReleasedKey
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#@OutlineReleasedKey
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#@OutlineReleasedKey
