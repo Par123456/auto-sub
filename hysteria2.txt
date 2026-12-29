@@ -33,12 +33,16 @@ hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444/?insecure=1&sni=www.loveli
 hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444?insecure=1&sni=www.lovelive-anime.jp#
 hysteria2://KevinZakarian@179.61.132.96:8443?insecure=1&sni=179.61.132.96&obfs=salamander&obfs-password=KevinZakarian#
 hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#
-hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#
 hysteria2://NL2026hy@147.45.149.88:8443?insecure=0&sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#vpnbaz
 hysteria2://NL2026hy@147.45.149.88:8443?security=tls&obfs=salamander&obfs-password=SalamanderNL2026&insecure=0&sni=nl.nobelchat.ru#Tel-@ProxyMtAlpha
 hysteria2://NL2026hy@147.45.149.88:8443?security=tls&obfs=salamander&obfs-password=SalamanderNL2026&insecure=0&sni=nl.nobelchat.ru#vpnbaz
+hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#
+hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.162:8443?insecure=1&sni=hopp-netherland-new.dynuddns.net#
+hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.163:8443?insecure=1&sni=hopp-netherland-new.dynuddns.net#
 hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple
 hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#@prrofile_purple
+hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@79.98.37.253:8443?obfs=salamander&obfs-password=8be36a5c88bb383fc519239c2bb92bba&sni=vpn-rating.space#
+hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@79.98.37.253:8443?sni=vpn-rating.space&obfs=salamander&obfs-password=8be36a5c88bb383fc519239c2bb92bba#
 hysteria2://af9e1b9f-3ee6-4184-a330-bb110419687a@jp.555199.xyz:20000/?insecure=0&sni=sg.555199.xyz&mport=20000-30000#
 hysteria2://af9e1b9f-3ee6-4184-a330-bb110419687a@sg.555199.xyz:5000/?insecure=0&sni=sg.555199.xyz&mport=5000-12000#
 hysteria2://af9e1b9f-3ee6-4184-a330-bb110419687a@us.555199.xyz:5000/?insecure=0&sni=sg.555199.xyz&mport=5000-12000#
@@ -63,7 +67,6 @@ hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000?security=tls&sni=www.m
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::5]:22000?security=tls&sni=www.microsoft.com&insecure=1#
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::6]:22000?security=tls&sni=www.microsoft.com&insecure=1#
 hysteria2://eb2c21bf-ac84-442e-8869-c0f208ef9a4c@135.126.18.11:8443?insecure=1&sni=fr.static-s3.org#
-hysteria2://f6207505171a5f7e7cb36ae9@158.180.78.108:443?insecure=1&sni=www.bing.com#
 hysteria2://frRpTvTxsCwm4vWGz88LMgoe@51.254.243.107:21401?insecure=0&sni=eu1.px.enzonic.com&obfs=salamander&obfs-password=HR2Dh9ApVDAaAUqv3LSGpSfG#@WallWeb
 hysteria2://frRpTvTxsCwm4vWGz88LMgoe@51.254.243.107:21401?security=tls&obfs=salamander&obfs-password=HR2Dh9ApVDAaAUqv3LSGpSfG&insecure=0&sni=eu1.px.enzonic.com#@WallWeb
 hysteria2://frRpTvTxsCwm4vWGz88LMgoe@eu1.px.enzonic.com:21401?insecure=0&sni=eu1.px.enzonic.com&obfs=salamander&obfs-password=HR2Dh9ApVDAaAUqv3LSGpSfG#@WallWeb
